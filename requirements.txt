@@ -1,0 +1,47 @@
+# -----------------------------
+# Core API + validation
+# -----------------------------
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.8.2
+pydantic-settings==2.4.0
+python-multipart==0.0.9
+orjson==3.10.7
+
+# -----------------------------
+# Persistence (SQLite via SQLAlchemy)
+# -----------------------------
+sqlalchemy==2.0.32
+alembic==1.13.2
+
+# -----------------------------
+# Data profiling + stats + ML checks
+# -----------------------------
+pandas==2.2.2
+numpy==2.0.1
+scipy==1.14.0
+scikit-learn==1.5.1
+
+# -----------------------------
+# HTTP client (LLM adapter + tests)
+# -----------------------------
+httpx==0.27.2
+
+# -----------------------------
+# Testing
+# -----------------------------
+pytest==8.3.2
+pytest-asyncio==0.24.0
+
+# -----------------------------
+# Dev quality tools (resume-grade)
+# -----------------------------
+black==24.8.0
+ruff==0.6.3
+
+# -----------------------------
+# frontend
+# -----------------------------
+streamlit==1.37.1
+requests==2.32.3
+python-dotenv==1.0.1

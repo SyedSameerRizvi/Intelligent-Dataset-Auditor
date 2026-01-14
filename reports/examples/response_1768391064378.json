@@ -1,0 +1,75 @@
+{
+  "audit_id": 16,
+  "items": [
+    {
+      "finding_type": "schema_integrity",
+      "issue_name": "High missingness in columns",
+      "severity": "medium",
+      "confidence": 0.9,
+      "description": "Some columns have substantial missing values which can bias training or break feature pipelines.",
+      "evidence": {
+        "columns": [
+          "income"
+        ],
+        "missing_rate": {
+          "income": 0.2421686746987952
+        }
+      }
+    },
+    {
+      "finding_type": "schema_integrity",
+      "issue_name": "Duplicate rows detected",
+      "severity": "medium",
+      "confidence": 0.95,
+      "description": "Duplicate records can distort distributions, inflate confidence, and leak into evaluation splits.",
+      "evidence": {
+        "duplicate_row_count": 30,
+        "duplicate_row_rate": 0.03614457831325301
+      }
+    },
+    {
+      "finding_type": "schema_integrity",
+      "issue_name": "Duplicate primary keys detected",
+      "severity": "critical",
+      "confidence": 0.95,
+      "description": "Primary key collisions indicate data integrity issues (joins, merges, identity).",
+      "evidence": {
+        "primary_key": "id",
+        "duplicate_key_count": 30
+      }
+    },
+    {
+      "finding_type": "distribution",
+      "issue_name": "Numeric outliers detected (robust MAD)",
+      "severity": "medium",
+      "confidence": 0.85,
+      "description": "Extreme numeric values can destabilize training, scaling, and loss functions.",
+      "evidence": {
+        "column": "income",
+        "outlier_count": 10,
+        "outlier_rate": 0.01589825119236884,
+        "examples": [
+          500000,
+          500000,
+          500000,
+          500000,
+          500000
+        ]
+      }
+    },
+    {
+      "finding_type": "supervised",
+      "issue_name": "Severe class imbalance",
+      "severity": "high",
+      "confidence": 0.9,
+      "description": "Severe imbalance can cause misleading accuracy and poor minority-class performance.",
+      "evidence": {
+        "label": "label",
+        "class_distribution": {
+          "0": 0.936144578313253,
+          "1": 0.06385542168674699
+        }
+      }
+    }
+  ]
+}

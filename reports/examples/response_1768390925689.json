@@ -1,0 +1,114 @@
+{
+  "dataset": {
+    "id": 13,
+    "name": "syn_ack"
+  },
+  "version": {
+    "id": 15,
+    "version_tag": "v8",
+    "file_sha256": "548c240731d2eddd8a19eea0d52881262d6a265f8a030ab7adf7dd86cb27259a"
+  },
+  "schema_snapshot": {
+    "row_count": 830,
+    "column_count": 6,
+    "columns": [
+      {
+        "name": "id",
+        "inferred_dtype": "int64",
+        "non_null_count": 830,
+        "null_count": 0,
+        "unique_count": 800,
+        "example_values": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "name": "age",
+        "inferred_dtype": "float64",
+        "non_null_count": 830,
+        "null_count": 0,
+        "unique_count": 61,
+        "example_values": [
+          "35.0",
+          "39.0",
+          "32.0",
+          "24.0",
+          "30.0"
+        ]
+      },
+      {
+        "name": "income",
+        "inferred_dtype": "float64",
+        "non_null_count": 629,
+        "null_count": 201,
+        "unique_count": 595,
+        "example_values": [
+          "58328.60146939939",
+          "65352.55917528808",
+          "60570.28120523304",
+          "78543.03725217318",
+          "65881.01435082605"
+        ]
+      },
+      {
+        "name": "city",
+        "inferred_dtype": "object",
+        "non_null_count": 830,
+        "null_count": 0,
+        "unique_count": 3,
+        "example_values": [
+          "B",
+          "A",
+          "C"
+        ]
+      },
+      {
+        "name": "label",
+        "inferred_dtype": "int64",
+        "non_null_count": 830,
+        "null_count": 0,
+        "unique_count": 2,
+        "example_values": [
+          "0",
+          "1"
+        ]
+      },
+      {
+        "name": "label_copy",
+        "inferred_dtype": "int64",
+        "non_null_count": 830,
+        "null_count": 0,
+        "unique_count": 2,
+        "example_values": [
+          "0",
+          "1"
+        ]
+      }
+    ]
+  },
+  "profile_summary": {
+    "missing_rate_by_column": {
+      "id": 0,
+      "age": 0,
+      "income": 0.2421686746987952,
+      "city": 0,
+      "label": 0,
+      "label_copy": 0
+    },
+    "duplicate_row_count": 30,
+    "numeric_columns": [
+      "id",
+      "age",
+      "income",
+      "label",
+      "label_copy"
+    ],
+    "categorical_columns": [
+      "city"
+    ]
+  }
+}

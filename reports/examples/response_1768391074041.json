@@ -1,0 +1,40 @@
+{
+  "audit_id": 16,
+  "report": {
+    "executive_summary": "High risk dataset with missing values, duplicate rows and primary keys, outliers, and class imbalance.",
+    "key_risks": [
+      "Missing values in 'income' column",
+      "Duplicate rows detected",
+      "Primary key collisions detected",
+      "Numeric outliers in 'income' column",
+      "Severe class imbalance"
+    ],
+    "recommended_actions": [
+      "Address missing values in 'income' column",
+      "Remove duplicate rows",
+      "Resolve primary key collisions",
+      "Handle numeric outliers in 'income' column",
+      "Balance class distribution"
+    ],
+    "assumptions_and_limits": [
+      "Assumes deterministic checks were used to identify issues.",
+      "Assumes findings are based on provided data."
+    ],
+    "confidence_notes": [
+      "Confidence in findings is high (0.9-0.95)."
+    ],
+    "questions_for_data_owner": [
+      "Can missing values in 'income' column be safely imputed or removed?",
+      "How were duplicate rows introduced and how can they be prevented in the future?",
+      "What is the impact of primary key collisions on data integrity?",
+      "How can numeric outliers in 'income' column be handled?",
+      "What steps can be taken to balance class distribution?"
+    ]
+  },
+  "model_metadata": {
+    "llm_enabled": true,
+    "provider": "groq",
+    "model": "llama-3.1-8b-instant",
+    "mode": "llm"
+  }
+}

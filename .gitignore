@@ -1,0 +1,16 @@
+# venv / caches
+.venv/
+__pycache__/
+*.pyc
+
+# local env + DB + uploads
+.env
+*.db
+data/*
+!data/.gitkeep
+
+# reports: keep examples only if you choose
+reports/*
+!reports/.gitkeep
+!reports/examples/
+!reports/examples/**
